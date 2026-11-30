@@ -1,31 +1,60 @@
 [
-    {
-      "name": "Épée en fer",
-      "picture": "/images/epee_fer.png",
-      "craft": [
-        {
-          "name": "Fer",
-          "quantity": 3
-        },
-        {
-          "name": "Bronze",
-          "quantity": 1
-        }
-      ]
-    },
-    {
-      "name": "Hache de guerre",
-      "picture": "/images/hache_guerre.png",
-      "craft": [
-        {
-          "name": "Fer",
-          "quantity": 4
-        },
-        {
-          "name": "Or",
-          "quantity": 2
-        }
-      ]
-    }
-  ]
-  
+  {
+    "name": "murdebouclier",
+    "picture": "/images/armes/shazakhnaman.png",
+    "craft": [
+      {
+        "name": "Lingot de bronze",
+        "quantity": "6",
+        "photo": "/images/ressources/lingotdebronze.png"
+
+      },
+      {
+        "name": "Lingot d'acier",
+        "quantity": "6",
+        "photo":"/images/ressources/lingodacier.png"
+
+      },
+      {
+        "name": "Peau",
+        "quantity": "3",
+        "photo":"/images/ressources/peau.png"
+
+      },
+      {
+        "name": "Bois elfique",
+        "quantity": "8",
+        "photo":"/images/ressources/boiselfique.png"
+
+      }
+     
+    ],
+    "type":"épée"
+  },
+  {
+    "name": "marteau en diamant pures",
+    "picture": "/images/armes/marteaudiamantpur.png",
+    "craft": [
+      {
+        "name": "Diamants  purs",
+        "quantity": "15",
+        "photo": "/images/ressources/diamantpur.png"
+
+      },
+      {
+        "name": "Tissu de qualité",
+        "quantity": "2",
+        "photo":"/images/ressources/tissudequalite.png"
+
+      },
+      {
+        "name": "Bois de fer",
+        "quantity": "4",
+        "photo":"/images/ressources/boisdefer.png"
+
+      }
+     
+    ],
+    "type":"outils"
+  }
+]

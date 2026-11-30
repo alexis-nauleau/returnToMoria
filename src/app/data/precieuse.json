@@ -1,8 +1,46 @@
 [
     {
-      "name": "Diamand",
-      "picture": "/images/epee_fer.png",
-      "location":""  
+      "name": "Citrine",
+      "picture": "/images/ressources/citrine.png",
+      "location":"Fer"  
+    },
+    {
+      "name": "Ambre",
+      "picture": "/images/ressources/ambre.png",
+      "location":"Charbon"  
+    },
+    {
+      "name": "Grenat",
+      "picture": "/images/ressources/grenat.png",
+      "location":"Etain"  
+    },
+    {
+      "name": "Zelebe",
+      "picture": "/images/ressources/Zelebe.png",
+      "location":"Cuivre"  
+    },
+    {
+      "name": "Quartz",
+      "picture": "/images/ressources/quartz.png",
+      "location":"Or"  
+    },
+
+
+
+      {
+      "name": "Topaze",
+      "picture": "/images/ressources/citrine.png",
+      "location":"Gemmes précieuses"  
+    },
+    {
+      "name": "Saphir",
+      "picture": "/images/ressources/saphir.png",
+      "location":"Gemmes précieuses"  
+    },
+    {
+      "name": "Diamant noir",
+      "picture": "/images/ressources/diamantnoir.png",
+      "location":"Gemmes précieuses"  
     }
   ]
   

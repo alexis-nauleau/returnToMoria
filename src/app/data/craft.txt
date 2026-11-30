@@ -1,0 +1,28 @@
+
+pioche fer
+3 fragements 
+4 bois
+
+torche
+1 bois
+
+hacheimprovise
+3 fragements
+4 bois
+2 morceau d'étoffe
+
+epe de fer
+3 lingots de fer
+4 bois
+1 morceau de peau
+
+bouclier coline de fer
+3 lingots de fer
+6 bois
+
+marteau en fer
+2 lingots de fer
+4 bois
+
+
+

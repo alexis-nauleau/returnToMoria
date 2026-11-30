@@ -1,30 +1,21 @@
 [
     {
-      "name": "Forge",
-      "picture": "/images/forge.png",
+      "name": "lingot d'acier.png",
+      "picture": "/images/ressources/lingodacier.png",
       "craft": [
-        {
-          "name": "Pierre",
-          "quantity": 10
-        },
         {
           "name": "Fer",
-          "quantity": 5
-        }
-      ]
-    },
-    {
-      "name": "Tour de guet",
-      "picture": "/images/tour_guet.png",
-      "craft": [
-        {
-          "name": "Bois",
-          "quantity": 15
+          "quantity": "3",
+          "photo": "/images/ressources/fer.png"
+  
         },
         {
-          "name": "Pierre",
-          "quantity": 8
+          "name": "Charbon",
+          "quantity": "3",
+          "photo":"/images/ressources/charbon.png"
+  
         }
+       
       ]
     }
   ]

@@ -3,67 +3,73 @@
     "name": "Fer",
     "picture": "/images/ressources/fer.png",
     "craft": [],
-    "type": "base"
+    "type": "minerais"
   },
   {
     "name": "Charbon",
     "picture": "/images/ressources/charbon.png",
     "craft": [],
-    "type": "base"
+    "type": "minerais"
+  },
+  {
+    "name": "quartzveritable",
+    "picture": "/images/ressources/quartzveritable.png",
+    "craft": [],
+    "type": "minerais"
   },
   {
     "name": "Cuivre",
     "picture": "/images/ressources/cuivre.png",
     "craft": [],
-    "type": "base"
+    "type": "minerais"
   },
   {
     "name": "Etain",
     "picture": "/images/ressources/etain.png",
     "craft": [],
-    "type": "base"
+    "type": "minerais"
   },
   {
     "name": "Argent",
     "picture": "/images/ressources/argent.png",
     "craft": [],
-    "type": "base"
+    "type": "minerais"
   },
   {
     "name": "Sel",
     "picture": "/images/ressources/sel.png",
     "craft": [],
-    "type": "base"
+    "type": "minerais"
   },
   {
     "name": "Résine",
     "picture": "/images/ressources/resine.png",
     "craft": [],
-    "type": "base"
+    "type": "minerais"
   },
   {
     "name": "Or",
     "picture": "/images/ressources/or.png",
     "craft": [],
-    "type": "base"
+    "type": "minerais"
   },
   {
     "name": "Pierre de soleil",
     "picture": "/images/ressources/pierredesoleil.png",
     "craft": [],
-    "type": "base"
+    "type": "minerais"
   },
   {
     "name": "Minerais stellaire",
     "picture": "/images/ressources/mineraistellaire.png",
     "craft": [],
-    "type": "base"
+    "type": "minerais"
   },
   {
     "name": "Mithril",
     "picture": "/images/ressources/mithril.png",
     "craft": [],
-    "type": "base"
+    "type": "minerais"
   },
   {
     "name": "Pierre",
@@ -79,7 +85,7 @@
   },
   {
     "name": "Diamant",
-    "picture": "/images/ressources/diamant.png",
+    "picture": "/images/ressources/diamantpur.png",
     "craft": [],
     "type": "base"
   },
@@ -87,39 +93,252 @@
     "name": "Bois",
     "picture": "/images/ressources/bois.png",
     "craft": [],
-    "type": "base"
+    "type": "bois"
   },
   {
     "name": "Bois elfique",
     "picture": "/images/ressources/boiselfique.png",
     "craft": [],
-    "type": "base"
+    "type": "bois"
   },
   {
     "name": "Bois d'ubasam",
     "picture": "/images/ressources/boisubasam.png",
     "craft": [],
-    "type": "base"
+    "type": "bois"
   },
   {
     "name": "Bois de fer",
     "picture": "/images/ressources/boisdefer.png",
     "craft": [],
-    "type": "test"
+    "type": "bois"
   },
   {
-    "name": "Lingots",
-    "picture": "/images/ressources/lingots.png",
+    "name": "Lingot de fer",
+    "picture": "/images/ressources/Lingotdefer.png",
+    "craft": [
+      {
+        "name": "Fer",
+        "quantity": "3",
+        "photo":"/images/ressources/fer.png"
+
+      }
+    ],
+    "type": "lingot"
+  },
+  {
+    "name": "lingot d'acier.png",
+    "picture": "/images/ressources/lingodacier.png",
+    "craft": [
+      {
+        "name": "Fer",
+        "quantity": "3",
+        "photo": "/images/ressources/fer.png"
+
+      },
+      {
+        "name": "Charbon",
+        "quantity": "3",
+        "photo":"/images/ressources/charbon.png"
+
+      }
+     
+    ],
+    "type": "lingot"
+  }, {
+    "name": "lingot de bronze",
+    "picture": "/images/ressources/lingotdebronze.png",
     "craft": [
       {
         "name": "Cuivre",
-        "quantity": 2
+        "quantity": "3",
+        "photo": "/images/ressources/cuivre.png"
+
       },
       {
-        "name": "Étain",
-        "quantity": 1
+        "name": "Etain",
+        "quantity": "3",
+        "photo":"/images/ressources/etain.png"
+
+      }
+     
+    ],
+    "type": "lingot"
+  },
+  {
+    "name": "lingotdecuivre",
+    "picture": "/images/ressources/lingotdecuivre.png",
+    "craft": [
+      {
+        "name": "Fer",
+        "quantity": "3",
+        "photo": "/images/ressources/fer.png"
+
+      },
+      {
+        "name": "Cuivre",
+        "quantity": "3",
+        "photo":"/images/ressources/cuivre.png"
+
+      }
+     
+    ],
+    "type": "lingot"
+  },
+  {
+    "name": "lingot d'argent",
+    "picture": "/images/ressources/lingotdargent.png",
+    "craft": [
+      {
+        "name": "Argent",
+        "quantity": "3",
+        "photo": "/images/ressources/argent.png"
+
       }
     ],
-    "type": "base"
+    "type": "lingot"
+  },
+  {
+    "name": "lingot de metal stellaire",
+    "picture": "/images/ressources/lingodemetalstellaire.png",
+    "craft": [
+      {
+        "name": "Minerais stellaire",
+        "quantity": "6",
+        "photo": "/images/ressources/mineraistellaire.png"
+
+      },
+      {
+        "name": "Charbon",
+        "quantity": "3",
+        "photo": "/images/ressources/charbon.png"
+
+      }
+    ],
+    "type": "lingot"
+  },
+  {
+    "name": "lingotdemithril",
+    "picture": "/images/ressources/lingotdemithril.png",
+    "craft": [
+      {
+        "name": "Mithril",
+        "quantity": "6",
+        "photo": "/images/ressources/mithril.png"
+
+      }
+    ],
+    "type": "lingot"
+  },
+  {
+    "name": "lingotdor",
+    "picture": "/images/ressources/lingotdor.png",
+    "craft": [
+      {
+        "name": "Or",
+        "quantity": "3",
+        "photo": "/images/ressources/or.png"
+
+      }
+    ],
+    "type": "lingot"
+  },
+  {
+    "name": "lingotdeshanor",
+    "picture": "/images/ressources/lingotdeshanor.png",
+    "craft": [
+      {
+        "name": "Cuivre",
+        "quantity": "2",
+        "photo": "/images/ressources/cuivre.png"
+
+      },
+      {
+        "name": "Argent",
+        "quantity": "2",
+        "photo": "/images/ressources/argent.png"
+
+      },
+      {
+        "name": "Etain",
+        "quantity": "2",
+        "photo": "/images/ressources/etain.png"
+
+      }
+    ],
+    "type": "lingot"
+  },
+  {
+    "name": "lingotdekhazad",
+    "picture": "/images/ressources/lingotdekhazad.png",
+    "craft": [
+      {
+        "name": "Fer",
+        "quantity": "6",
+        "photo": "/images/ressources/fer.png"
+
+      },
+      {
+        "name": "Or",
+        "quantity": "3",
+        "photo": "/images/ressources/or.png"
+
+      }
+    ],
+    "type": "lingot"
+  }
+  ,
+  {
+    "name": "lingotdenogrod",
+    "picture": "/images/ressources/lingotdenogrod.png",
+    "craft": [
+      {
+        "name": "Pierre de soleil",
+        "quantity": "3",
+        "photo": "/images/ressources/pierredesoleil.png"
+
+      },
+      {
+        "name": "Quartz veritable",
+        "quantity": "12",
+        "photo": "/images/ressources/quartzveritable.png"
+
+      },
+      {
+        "name": "Fer",
+        "quantity": "3",
+        "photo": "/images/ressources/fer.png"
+
+
+      }
+    ],
+    "type": "lingot"
+  },
+  {
+    "name": "lingotdeferdedurinul",
+    "picture": "/images/ressources/lingotdeferdedurinul.png",
+    "craft": [
+      {
+        "name": "Sel",
+        "quantity": "3",
+        "photo": "/images/ressources/sel.png"
+
+      },
+      {
+        "name": "Scorie de Gundabad ",
+        "quantity": "3",
+        "photo": "/images/ressources/scorie.png"
+
+      }
+    ],
+    "type": "lingot"
+  },
+  {
+    "name": "Scorie de Gundabad ",
+    "picture": "/images/ressources/scorie.png",
+    "craft": [
+     
+    ],
+    "type": "Métaux"
   }
 ]

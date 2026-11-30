@@ -10,6 +10,7 @@ export default {
   theme: {
   	extend: {
   		colors: {
+			custom:{brown:'#a07e71'},
   			background: 'hsl(var(--background))',
   			foreground: 'hsl(var(--foreground))',
   			card: {

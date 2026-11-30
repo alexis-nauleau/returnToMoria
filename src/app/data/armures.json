@@ -1,23 +1,66 @@
 [
-    {
-      "name": "Casque en fer",
-      "picture": "/images/casque_fer.png",
-      "craft": [
-        {
-          "name": "Fer",
-          "quantity": 2
-        }
-      ]
-    },
-    {
-      "name": "Plastron en or",
-      "picture": "/images/plastron_or.png",
-      "craft": [
-        {
-          "name": "Or",
-          "quantity": 5
-        }
-      ]
-    }
-  ]
-  
+  {
+    "name": "murdebouclier",
+    "picture": "/images/armures/murdebouclier.png",
+    "craft": [
+      {
+        "name": "Lingot de bronze",
+        "quantity": "6",
+        "photo": "/images/ressources/lingotdebronze.png"
+
+      },
+      {
+        "name": "Lingot d'acier",
+        "quantity": "6",
+        "photo":"/images/ressources/lingodacier.png"
+
+      },
+      {
+        "name": "Peau",
+        "quantity": "3",
+        "photo":"/images/ressources/peau.png"
+
+      },
+      {
+        "name": "Bois elfique",
+        "quantity": "8",
+        "photo":"/images/ressources/boiselfique.png"
+
+      }
+     
+    ],
+    "type":"bouclier"
+  },
+  {
+    "name": "murdebouclier",
+    "picture": "/images/armures/murdebouclier.png",
+    "craft": [
+      {
+        "name": "Lingot de bronze",
+        "quantity": "6",
+        "photo": "/images/ressources/lingotdebronze.png"
+
+      },
+      {
+        "name": "Lingot d'acier",
+        "quantity": "6",
+        "photo":"/images/ressources/lingodacier.png"
+
+      },
+      {
+        "name": "Peau",
+        "quantity": "3",
+        "photo":"/images/ressources/peau.png"
+
+      },
+      {
+        "name": "Bois elfique",
+        "quantity": "8",
+        "photo":"/images/ressources/boiselfique.png"
+
+      }
+     
+    ],
+    "type":"casque"
+  }
+]

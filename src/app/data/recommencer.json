@@ -1,0 +1,167 @@
+[
+  {
+    "quantite": 500,
+    "nom": "Bois",
+    "picture": "/images/ressources/bois.png"
+  },
+  {
+    "quantite": 120,
+    "nom": "Bois d'ubasam",
+    "picture": "/images/ressources/boisubasam.png"
+  },
+  {
+    "quantite": 125,
+    "nom": "Bois de fer",
+    "picture": "/images/ressources/boisdefer.png"
+  },
+  {
+    "quantite": 10,
+    "nom": "Bois elfique",
+    "picture": "/images/ressources/boiselfique.png"
+  },
+  {
+    "quantite": 150,
+    "nom": "Charbon",
+    "picture": "/images/ressources/charbon.png"
+  },
+  {
+    "quantite": 11,
+    "nom": "Cuir fin",
+    "picture": "/images/ressources/cuirfin.png"
+  },
+  {
+    "quantite": 9,
+    "nom": "Diamant",
+    "picture": "/images/ressources/diamant.png"
+  },
+  {
+    "quantite": 150,
+    "nom": "Diamant noir",
+    "picture": "/images/ressources/diamantnoir.png"
+  },
+  {
+    "quantite": 305,
+    "nom": "Diamant pur",
+    "picture": "/images/ressources/diamantpur.png"
+  },
+  {
+    "quantite": 6,
+    "nom": "Écailles",
+    "picture": "/images/ressources/ecailles.png"
+  },
+  {
+    "quantite": 200,
+    "nom": "Fragments de métal",
+    "picture": "/images/ressources/fragmentsdemetal.png"
+  },
+  {
+    "quantite": 420,
+    "nom": "Granit",
+    "picture": "/images/ressources/granit.png"
+  },
+  {
+    "quantite": 17,
+    "nom": "Lingot d'acier",
+    "picture": "/images/ressources/lingotacier.png"
+  },
+  {
+    "quantite": 13,
+    "nom": "Lingot d'argent",
+    "picture": "/images/ressources/lingotargent.png"
+  },
+  {
+    "quantite": 16,
+    "nom": "Lingot de bronze",
+    "picture": "/images/ressources/lingotbronze.png"
+  },
+  {
+    "quantite": 12,
+    "nom": "Lingot de cuivre",
+    "picture": "/images/ressources/lingotcuivre.png"
+  },
+  {
+    "quantite": 13,
+    "nom": "Lingot de durinul",
+    "picture": "/images/ressources/lingotdurinul.png"
+  },
+  {
+    "quantite": 21,
+    "nom": "Lingot de fer",
+    "picture": "/images/ressources/lingotfer.png"
+  },
+  {
+    "quantite": 19,
+    "nom": "Lingot de kazad",
+    "picture": "/images/ressources/lingotkazad.png"
+  },
+  {
+    "quantite": 15,
+    "nom": "Lingot de mithril",
+    "picture": "/images/ressources/lingotmithril.png"
+  },
+  {
+    "quantite": 22,
+    "nom": "Lingot de shanor",
+    "picture": "/images/ressources/lingotshanor.png"
+  },
+  {
+    "quantite": 12,
+    "nom": "Morceau d'étoffe",
+    "picture": "/images/ressources/morceaudetoffe.png"
+  },
+  {
+    "quantite": 12,
+    "nom": "Peau",
+    "picture": "/images/ressources/peau.png"
+  },
+  {
+    "quantite": 766,
+    "nom": "Pierre",
+    "picture": "/images/ressources/pierre.png"
+  },
+  {
+    "quantite": 7,
+    "nom": "Pierre de soleil",
+    "picture": "/images/ressources/pierredesoleil.png"
+  },
+  {
+    "quantite": 1,
+    "nom": "Présent de Maal",
+    "picture": "/images/ressources/presentdemaal.png"
+  },
+  {
+    "quantite": 6,
+    "nom": "Quartz véritable",
+    "picture": "/images/ressources/quartzveritable.png"
+  },
+  {
+    "quantite": 79,
+    "nom": "Résine",
+    "picture": "/images/ressources/resine.png"
+  },
+  {
+    "quantite": 12,
+    "nom": "Sel",
+    "picture": "/images/ressources/sel.png"
+  },
+  {
+    "quantite": 3,
+    "nom": "Shanor",
+    "picture": "/images/ressources/shanor.png"
+  },
+  {
+    "quantite": 6,
+    "nom": "Tissu numénoréen",
+    "picture": "/images/ressources/tissunumenoreen.png"
+  },
+  {
+    "quantite": 49,
+    "nom": "Ubasam",
+    "picture": "/images/ressources/ubasam.png"
+  },
+  {
+    "quantite": 3,
+    "nom": "Zeleb",
+    "picture": "/images/ressources/zeleb.png"
+  }
+]
